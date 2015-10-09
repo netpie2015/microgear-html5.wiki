@@ -8,7 +8,7 @@ microgear-html5 คือ client library ที่ทำหน้าที่เ
 # ตัวอย่างการใช้งาน
 -----------------------
 * [การใช้งานทั่วไป](https://github.com/netpieio/microgear-html5/wiki/การใช้งานทั่วไป)
-* การใช้งานแบบ โต้ตอบ
+* [การใช้งานแบบ โต้ตอบ](https://github.com/netpieio/microgear-html5/wiki/การใช้งานแบบ-โต้ตอบ)
 
 # ปัญหาที่พบบ่อย
 -----------------------
