@@ -1,4 +1,4 @@
-Welcome to the microgear-html5 wiki!ยินดีต้อนรับ นักพัฒนาทุกท่าน ที่สนใจการพัฒนา โดยใช้ Microgear Library สำหรับ HTML5
+ยินดีต้อนรับ นักพัฒนาทุกท่าน ที่สนใจการพัฒนา โดยใช้ Microgear Library สำหรับ HTML5
 หากท่านเพิ่งจะเริ่มต้นพัฒนา แนะนำให้ศึกษา วิธีการติดตั้ง และตัวอย่าง source code ได้จาก [README.md](https://github.com/netpieio/microgear-html5/blob/master/README.md)
 
 # แนะนำ Library
